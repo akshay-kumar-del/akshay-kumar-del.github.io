@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akshay Kumar | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: #e5e7eb;
+  scroll-behavior: smooth;
+}
+
+/* BACKGROUND GRAPHICS */
+.bg-circle {
+  position: fixed;
+  width: 280px;
+  height: 280px;
+  background: radial-gradient(circle, #38bdf8, transparent);
+  opacity: 0.12;
+  z-index: -1;
+}
+.bg1 { top: 8%; left: -120px; }
+.bg2 { bottom: 8%; right: -120px; }
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 10%;
+  position: fixed;
+  width: 100%;
+  background: rgba(2,6,23,0.92);
+  backdrop-filter: blur(10px);
+  z-index: 100;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+nav ul {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: #e5e7eb;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+/* HERO */
+header {
+  min-height: calc(100vh - 160px);
+  background: linear-gradient(120deg, #020617, #1e293b);
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  text-align: center;
+  padding: 0 10% 25px;
+}
+
+.hero h1 span {
+  color: #38bdf8;
+}
+
+.hero p {
+  margin: 12px 0;
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.buttons {
+  margin-top: 16px;
+}
+
+.btn {
+  display: inline-block;
+  margin: 5px;
+  padding: 12px 30px;
+  background: #38bdf8;
+  color: #020617;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+.btn.outline {
+  background: transparent;
+  border: 2px solid #38bdf8;
+  color: #38bdf8;
+}
+
+/* SECTIONS */
+section {
+  padding: 40px 12%;
+  text-align: center;
+}
+
+#about {
+  padding-top: 15px;
+}
+
+section h2 {
+  font-size: 30px;
+  margin-bottom: 14px;
+}
+
+.light {
+  background: #020617;
+}
+
+/* SKILLS / TOOLS */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.skill {
+  padding: 22px;
+  background: #1e293b;
+  border-radius: 14px;
+  transition: 0.3s;
+}
+
+.skill:hover {
+  transform: translateY(-6px);
+  background: #38bdf8;
+  color: #020617;
+}
+
+/* PROJECTS */
+.project {
+  background: #1e293b;
+  padding: 26px;
+  border-radius: 14px;
+  margin-top: 22px;
+  text-align: left;
+}
+
+/* CONTACT */
+.contact p {
+  margin: 8px 0;
+}
+
+.contact a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+/* FOOTER */
+footer {
+  background: #020617;
+  padding: 18px;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* ANIMATION */
+.reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: 0.7s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg-circle bg1"></div>
+<div class="bg-circle bg2"></div>
+
+<nav>
+  <div class="logo">Akshay</div>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header>
+  <div class="hero">
+    <h1>Hi, I'm <span>Akshay Kumar</span></h1>
+    <p>Aspiring Software Developer | Machine Learning Enthusiast</p>
+
+    <div class="buttons">
+      <a href="Akshay_Kumar_Resume.pdf" target="_blank" class="btn outline">View Resume</a>
+      <a href="Akshay_Kumar_Resume.pdf" download class="btn">Download Resume</a>
+    </div>
+  </div>
+</header>
+
+<section id="about" class="reveal">
+  <h2>About Me</h2>
+  <p>
+    Aspiring engineering professional with a strong interest in software development,
+    machine learning, and problem-solving. Passionate about learning new technologies
+    and contributing to impactful projects.
+  </p>
+</section>
+
+<section id="skills" class="light reveal">
+  <h2>Technical Skills</h2>
+  <div class="skills-grid">
+    <div class="skill">Python</div>
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+  </div>
+
+  <h2 style="margin-top:40px;">Tools</h2>
+  <div class="skills-grid">
+    <div class="skill">Git & GitHub</div>
+    <div class="skill">VS Code</div>
+  </div>
+</section>
+
+<section class="reveal">
+  <h2>Soft Skills</h2>
+  <div class="skills-grid">
+    <div class="skill">Communication</div>
+    <div class="skill">Problem Solving</div>
+    <div class="skill">Teamwork</div>
+    <div class="skill">Adaptability</div>
+    <div class="skill">Time Management</div>
+  </div>
+</section>
+
+<section id="projects" class="reveal">
+  <h2>Projects</h2>
+
+  <div class="project">
+    <h3>Travel Itinerary Planner</h3>
+    <p>
+      A web-based application that helps users plan trips, explore destinations,
+      and manage travel details efficiently.
+    </p>
+  </div>
+
+  <div class="project">
+    <h3>Emotional Analysis in Music</h3>
+    <p>
+      Analyzed emotions in music using the DEAM dataset and openSMILE for feature extraction.
+    </p>
+  </div>
+</section>
+
+<section id="contact" class="light reveal contact">
+  <h2>Contact</h2>
+  <p>Email: <strong>akshaykumartallapally23@gmail.com</strong></p>
+  <p>Phone: <strong>9652509281</strong></p>
+  <p>
+    GitHub:
+    <a href="https://github.com/akshay-kumar-del" target="_blank">
+      github.com/akshay-kumar-del
+    </a>
+  </p>
+</section>
+
+<footer>
+  © 2026 Akshay Kumar | Portfolio
+</footer>
+
+<script>
+const reveals = document.querySelectorAll(".reveal");
+
+function revealOnScroll() {
+  reveals.forEach(el => {
+    const top = el.getBoundingClientRect().top;
+    if (top < window.innerHeight - 80) {
+      el.classList.add("active");
+    }
+  });
+}
+
+window.addEventListener("scroll", revealOnScroll);
+revealOnScroll();
+</script>
+
+</body>
+</html>
